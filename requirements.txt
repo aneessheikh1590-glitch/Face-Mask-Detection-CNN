@@ -1,0 +1,9 @@
+tensorflow==2.22.1
+keras==3.16.0
+streamlit==1.69.0
+opencv-python-headless==4.14.0.94
+numpy>=1.26,<2.6
+pandas>=2.2,<4
+pillow>=10,<14
+scikit-learn
+matplotlib

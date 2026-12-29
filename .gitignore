@@ -1,0 +1,11 @@
+data_repo/
+dataset/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+checkpoints/
+*.weights.h5
+*.zip
+*.tmp
