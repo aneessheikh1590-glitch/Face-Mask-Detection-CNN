@@ -1,5 +1,7 @@
 # Face Mask Detection Using CNN
 
+**Live Demo:**  https://anees-face-mask-detection.streamlit.app/
+
 ## Introduction
 A CNN trained from scratch with TensorFlow/Keras that classifies a face image as **Mask** or **No Mask**, with a Streamlit upload interface.
 
